@@ -5,7 +5,7 @@ An ultra-realistic 3D HD chess game built by **Chakravarthi** in a single self-c
 ## Live Demo
 
 Host this repository on GitHub Pages to play at:
-`https://<your-username>.github.io/<repo-name>/`
+`[https://chakravarthi-vr.github.io/grandmaster-3d/](https://chakravarthi-vr.github.io/grandmaster-3d/)`
 
 ## Features
 
