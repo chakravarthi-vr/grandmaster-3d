@@ -2,10 +2,10 @@
 
 An ultra-realistic 3D HD chess game built by **Chakravarthi** in a single self-contained HTML file (`index.html`). No build step, no server, and no installation required—works smoothly on desktop and mobile Chrome.
 
-## Live Demo
+## ## Live Demo
 
-Host this repository on GitHub Pages to play at:
-`[https://chakravarthi-vr.github.io/grandmaster-3d/](https://chakravarthi-vr.github.io/grandmaster-3d/)`
+Play now: [https://chakravarthi-vr.github.io/grandmaster-3d/](https://chakravarthi-vr.github.io/grandmaster-3d/)
+
 
 ## Features
 
